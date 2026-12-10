@@ -1,0 +1,1 @@
+{ "name": "token-sayaci", "version": "0.1.0", "description": "Konuşmanın altında anlık token kullanımını (girdi, çıktı, önbellek, toplam), bağlam doluluğunu ve haftalık/5 saatlik kalan hakkı gösterir", "license": "MIT", "types": "./types/index.d.ts" }
